@@ -15,3 +15,7 @@ npm start
 - Node.js
 - Express
 - PostgreSQL
+
+## Endpoints
+
+- `GET /` - health check basique
